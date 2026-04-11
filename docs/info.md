@@ -1,6 +1,6 @@
 # 298A Mrudul Suresh and Wahhaj Khan Documentation
 
-## Hi ~ Mrudul and Wahhaj
+## Introduction ~ Mrudul and Wahhaj
 
 Our names are Mrudul Suresh and Wahhaj Khan and we are 2B Computer Engineering students! We decided to partake in ECE 298A because we thought it to be a fun alternative to 298 and we definitely stand by our decision. We are complete beginners to anything Verilog and really don’t know a whole lot about hardware, so this course definitely helped us learn a lot!
 
