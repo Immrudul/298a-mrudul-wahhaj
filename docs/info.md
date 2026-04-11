@@ -72,7 +72,7 @@ Option 2 (if you have the UW-ASIC emulator)
   - comment out the hvsync_generator.v file
   - add a new file called “tt_um_immrudul_w7khan.v” in src
   - Paste in the project.v from our github
-  - Add /* verilator lint_off WIDTH */ to the top of the page and /* verilator lint_on WIDTH */ to the bottom (this is just to silence warnings and allow the UW-       ASIC emulator to compile
+  - Add `/* verilator lint_off WIDTH */` to the top of the page and `/* verilator lint_on WIDTH */` to the bottom
 - navigate to /vga_sim
   - Modify top_dino.v to change the top instance from tt_um_uwasic_dinogame to be tt_um_immrudul_w7khan
 - Enter your Linux environment
